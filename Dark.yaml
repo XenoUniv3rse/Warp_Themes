@@ -5,7 +5,7 @@ accent:
   right: "#00f15c"
 foreground: "#ffffff"
 background_image:
-  path: Dark.jpg
+  path: "Dark.jpg"
   opacity: 30
 details: darker
 terminal_colors:

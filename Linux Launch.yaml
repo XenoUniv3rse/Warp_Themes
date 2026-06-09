@@ -22,5 +22,5 @@ terminal_colors:
     cyan: "#e5e6fe"
     white: "#feffff"
 background_image:
-  path: LinuxLaunch.png
+  path: "LinuxLaunch.png"
   opacity: 30
