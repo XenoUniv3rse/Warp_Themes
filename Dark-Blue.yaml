@@ -1,0 +1,30 @@
+---
+background: "#000000"
+accent:
+  left: "#6ecd27"
+  right: "#27cd9e"
+foreground: "#ffffff"
+background_image:
+  path: DarkBlue.png
+  opacity: 30
+details: darker
+terminal_colors:
+  normal:
+    black: "#242424"
+    red: "#f9523b"
+    green: "#a5ff51"
+    yellow: "#fcfa76"
+    blue: "#53afff"
+    magenta: "#f72ff3"
+    cyan: "#5558ff"
+    white: "#f4f4f4"
+  bright:
+    black: "#000000"
+    red: "#ff1900"
+    green: "#6eff00"
+    yellow: "#fffb00"
+    blue: "#008cff"
+    magenta: "#ff00fb"
+    cyan: "#0008ff"
+    white: "#ffffff"
+name: Dark-Blue
